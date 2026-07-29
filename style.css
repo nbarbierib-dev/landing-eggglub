@@ -1,0 +1,242 @@
+*{
+    font-family: IBM Plex Mono, 'Courier New', Courier, monospace;
+    list-style: none;
+    box-sizing: border-box;
+}
+body{
+    background-color: #121212;
+    margin: 0px;
+}
+p{
+    color: white;
+    font-size: 16px;
+    line-height: 1.5;
+}
+h2{
+    color: white;
+    font-weight: 400;
+    font-size: 1.5rem;
+    padding: 8px 32px;
+    border-bottom: 1px solid white;
+    border-top: 1px solid white;
+    margin-bottom: 0px;
+}
+h3{
+    color: white;
+    font-weight: 400;
+    font-size: 1.25rem;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+ul{
+    padding: 0px;
+}
+header{
+    border-bottom: 1px solid white;
+    background-color: black;
+    height: 56px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+.nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: start;
+    gap: 16px;
+}
+.link-nav{
+    color: #ffffff;
+    text-decoration: none;
+}
+.link-nav:hover{
+    border-bottom: 1px solid white;
+}
+
+#banner{
+    width: 100%;
+    height: 740px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#about{
+    padding: 96px 200px;
+}
+.parrafo-centrado{
+    text-align: center;
+}
+
+.text-btn{
+    padding: 4px 200px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid white;
+}
+
+button{
+    padding: 8px 24px;
+    border: 1px solid white;
+    background-color: #121212;
+    color: white
+}
+button:hover{
+    padding: 8px 24px;
+    border: 1px solid white;
+    background-color: white;
+    color: #121212;
+}
+
+#music{
+    margin: 96px 0px;
+}
+.cards-conteiner{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 32px;
+    gap: 16px;
+}
+.card{
+    border: 1px solid white;
+    width: 430px;
+    height: 100%;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+}
+.cardimg{
+    border: 1px solid white;
+    width: 100%;
+}
+.album-date{
+    margin-top: 0px;
+}
+
+.bi{
+    color: white;
+    border: 1px solid white;
+    font-size: 1.4rem;
+    padding: 4px 8px;
+}
+
+.bi:hover{
+    color: #121212;
+    border: 1px solid white;
+    background-color: white;
+    font-size: 1.4rem;
+    padding: 4px 8px;
+}
+
+.icons{
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    padding: 8px 0px;
+}
+
+.text-form{
+    padding: 56px 200px;
+}
+
+.mail-link{
+    color:#5196FE;
+}
+
+#form{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 24px 0px;
+    gap: 16px;
+}
+input{
+    background-color: white;
+    border: 1px solid white;
+    color: white;
+    border-radius: 0px;
+    padding: 8px;
+    width: 400px;
+    height: 40px;
+}
+input:hover{
+    background-color: #121212;
+    border: 1px solid white;
+    color: white;
+    border-radius: 0px;
+}
+label{
+    color: white;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px;
+    gap: 16px;
+}
+
+
+
+@media (max-width: 767px) {
+    #about{
+        padding: 96px 40px;
+    }
+    #music{
+        margin: 64px 0px;
+    }
+    .cards-conteiner{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+    .text-btn{
+        padding: 4px 32px;
+    }
+    .text-form{
+        padding: 32px 32px;
+    }
+    #form{
+        flex-wrap: wrap;
+        justify-content: left;
+        gap: 32px;
+    }
+    footer{
+        padding: 40px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    #about{
+        padding: 96px 120px;
+    }
+    #music{
+        margin: 64px 0px;
+    }
+    .cards-conteiner{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+    .text-btn{
+        padding: 4px 120px;
+    }
+    .text-form{
+        padding: 32px 120px;
+    }
+    footer{
+        padding: 40px;
+    }
+
+}
